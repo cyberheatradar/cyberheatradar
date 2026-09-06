@@ -8,7 +8,7 @@ Open-source cybersecurity research & tooling focused on security news, threat in
 
 ### [Cyber Heat Radar](https://github.com/cyberheatradar/cyber-heat-radar)
 
-Cybersecurity news heat radar.
+Cybersecurity news triage and heat-based reporting.
 
 Collects and organizes public cybersecurity news covering vulnerabilities, active exploitation, ransomware, incidents, and other security developments. Reports are published at 05:00 / 11:00 / 17:00 JST.
 
@@ -19,7 +19,7 @@ Collects and organizes public cybersecurity news covering vulnerabilities, activ
 
 ### [Threat Actor Radar](https://github.com/cyberheatradar/threat-actor-radar)
 
-Public threat actor intelligence and activity tracking.
+Threat actor intelligence and activity tracking based on public sources.
 
 Organizes public information about threat actors, including activity timelines, relationships, commands and software used, and observed MITRE ATT&CK techniques.
 
